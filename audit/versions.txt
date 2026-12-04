@@ -1,0 +1,5 @@
+$ python --version; python -c "import numpy, pytest; print(...)\"   # 2026-12-04
+Python 3.13.14
+numpy 2.5.5
+pytest 9.2.0
+executable C:\Users\Hzj\.workbuddy\binaries\python\versions\3.13.12\python.exe

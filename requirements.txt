@@ -1,0 +1,21 @@
+# Pinned to what this deliverable was actually tested against -- read back from
+# `python -m pip list` on 2026-12-04 and recorded in audit/versions.txt -- rather
+# than to minimums. Two reasons:
+#
+#   * `tests/test_sample_output_matches_acs.py` compares the committed sample's
+#     sha256 against a fresh regeneration, and `test_bootstrap_determinism.py`
+#     compares intervals across processes. Both hold within one installed version
+#     and both would fail loudly, not silently, if a version change moved a float.
+#     A `>=` floor lets that happen on an unrelated `pip install`, where nobody is
+#     looking at this ticket.
+#   * The expected values in this suite are hand-computed decimal literals checked
+#     at 1e-12. The tolerance is deliberate, but it is a tolerance, so the version
+#     under which it was earned should be stated.
+#
+# To upgrade deliberately: re-run the suite and re-record the digests. A failure
+# there is information, not an obstacle.
+
+numpy==2.5.5
+
+# tests
+pytest==9.2.0

@@ -1,0 +1,4 @@
+# No end-of-line conversion anywhere: the recorded audit outputs and the sample
+# report are byte-for-byte evidence (the cross-process comparison hashes them),
+# so a reviewer-side checkout must reproduce the same bytes.
+* -text

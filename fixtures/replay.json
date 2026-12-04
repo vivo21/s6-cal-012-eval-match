@@ -1,0 +1,4211 @@
+{
+  "cards": [
+    {
+      "card_id": "card-0000",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.8214
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.8164
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.7061
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.6373
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.4023
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.2483
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0001",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.8211
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.7266
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.5501
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.5032
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.299
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.2118
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0002",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.8334
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.8155
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.8069
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.7643
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.5198
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.5073
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.4745
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.2996
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.2612
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.2475
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.2432
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.2193
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0003",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.8963
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.8536
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.7602
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.705
+        },
+        {
+          "enterprise_id": "ent-0000",
+          "score": 0.6106
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.4913
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.46
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.4072
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.3138
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.3125
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.2396
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.2376
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0004",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.868
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.8657
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.8587
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.4105
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.289
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.2106
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0005",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.8948
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.8912
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.8231
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.7876
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.6897
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.2253
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0006",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.8881
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.7842
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.6853
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.448
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.3959
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.2961
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.2471
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0007",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.8168
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.6502
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.4951
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.2492
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.2458
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.2352
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.203
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0008",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.9203
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.8128
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.7934
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.751
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.6487
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.6231
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.4755
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.4746
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.4599
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.4458
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.3486
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.2557
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.2332
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0009",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.8811
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.8589
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.785
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.6377
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.5939
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.5746
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.4035
+        },
+        {
+          "enterprise_id": "ent-0000",
+          "score": 0.3204
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.3066
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.2265
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0010",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.892
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.6636
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.6478
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.5772
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.5206
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.4912
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.4167
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.3822
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0011",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.7464
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.609
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.5321
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.369
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.2642
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.2246
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0012",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.8981
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.6834
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.6076
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.5615
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.5546
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.5414
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.5081
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.4945
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.4116
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.2836
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.2588
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0013",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.8518
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.7907
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.6761
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.649
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.6413
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.5155
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.423
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.4037
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.2429
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.2237
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0014",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.906
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.8405
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.6782
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.5402
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.4783
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.3907
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.3572
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0015",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.8195
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.7052
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.5424
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.5041
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.5033
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.4953
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.4297
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.4069
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.3617
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.2493
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0016",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.933
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.8844
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.8632
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.6644
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.647
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.5903
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.5692
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.5514
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.4192
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.3039
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.2923
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0017",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.8636
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.8562
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.708
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.6763
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.5482
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.3533
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.3074
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0018",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.9453
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.8551
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.7862
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.7682
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.7146
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.5686
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.3976
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.2943
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0019",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.9215
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.9142
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.8047
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.7777
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.7343
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.7189
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.6534
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.6068
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.5247
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.4437
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.4181
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.3318
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.237
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0020",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.8457
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.7388
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.7377
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.6569
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.6514
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.6458
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.4366
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.413
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.4066
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.3854
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.3756
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.3277
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.2386
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0021",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.9075
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.8611
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.8453
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.7772
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.7687
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.706
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.6893
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.6748
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.6185
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.49
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.4209
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.3519
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.2949
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0022",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.8825
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.8459
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.8223
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.7593
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.7104
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.6951
+        },
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.6918
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.6872
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.6384
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.5231
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.5014
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.4258
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0023",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.5932
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.5276
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.4418
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.427
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.4218
+        },
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.4025
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.2689
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0024",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.9478
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.5609
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.5121
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.4033
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.3984
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.2887
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.2639
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.2563
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.2341
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0025",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.6807
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.6284
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.5894
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.4199
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.3529
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.3435
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.3122
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.296
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.2746
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0026",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0000",
+          "score": 0.947
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.8795
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.8698
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.7905
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.7888
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.7476
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.6435
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.4291
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.2648
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.2131
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0027",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.6788
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.6067
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.5917
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.506
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.4574
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.4255
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0028",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.6378
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.6059
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.5804
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.445
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.3937
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.3228
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.2239
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0029",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.849
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.7672
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.693
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.5687
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.5119
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.3965
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.3965
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.3648
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.2592
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.2264
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0030",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.8727
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.8289
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.6731
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.6659
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.6611
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.6185
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.5901
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.5891
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.5507
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.4362
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.3262
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.2281
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0031",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.8627
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.7347
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.6624
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.6324
+        },
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.6151
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.5993
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.5692
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.5435
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.3296
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0032",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.934
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.932
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.9016
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.8703
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.7717
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.7389
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.6463
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.5022
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.4919
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.424
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.3681
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.2499
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0033",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.8275
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.7914
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.7843
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.6094
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.3886
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.2417
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.2348
+        }
+      ],
+      "requirement_type": "supply"
+    },
+    {
+      "card_id": "card-0034",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.8618
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.7217
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.4222
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.3644
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.3398
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.2315
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0035",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.9024
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.7186
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.6454
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.3419
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.3032
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.2843
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.2783
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0036",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.8646
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.801
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.7271
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.6828
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.4592
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.4398
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.4314
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.3504
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.2338
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0037",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.9468
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.7523
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.6645
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.6131
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.6079
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.5922
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0038",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.7998
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.7295
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.6154
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.6087
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.5315
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.4764
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.4516
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.3986
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.2612
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0039",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.901
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.8688
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.8072
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.7135
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.6688
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.4995
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.3039
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.2964
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.2547
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0040",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.8392
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.7915
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.7396
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.6901
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.6867
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.6701
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.4998
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.388
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.3744
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.3715
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.2288
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0041",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.9019
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.8945
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.884
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.855
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.82
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.758
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.6321
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.5457
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.386
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.3004
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.2805
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.2706
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.2253
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0042",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.9423
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.7679
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.7522
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.7147
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.6426
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.6421
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.3732
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.2863
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0043",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.8383
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.7459
+        },
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.6945
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.6909
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.673
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.6273
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.5771
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.3726
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0044",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.9242
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.8751
+        },
+        {
+          "enterprise_id": "ent-0012",
+          "score": 0.8102
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.7556
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.63
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.5782
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.4291
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.3797
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0045",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.9161
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.916
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.8967
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.8264
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.6535
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.5682
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.5394
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.5056
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.3991
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.3863
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0046",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.7809
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.7494
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.7237
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.6872
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.5863
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.5013
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.4423
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.3299
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0047",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.8391
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.7679
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.5978
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.4999
+        },
+        {
+          "enterprise_id": "ent-0000",
+          "score": 0.4722
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.2922
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0048",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.8895
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.5939
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.3728
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.3364
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.2759
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.2362
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0049",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.9352
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.9255
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.9182
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.8489
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.6276
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.4983
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.3732
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.2529
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0050",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.9069
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.8541
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.8045
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.7849
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.7585
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.676
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.6049
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.5387
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.4844
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.43
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0051",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.8283
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.8193
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.7653
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.7265
+        },
+        {
+          "enterprise_id": "ent-0012",
+          "score": 0.6511
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.607
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.5828
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.3835
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.3777
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0052",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.869
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.4919
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.4879
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.3776
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.269
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.2208
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0053",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.9209
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.7517
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.5963
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.5767
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.4832
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.292
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.2589
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0054",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.8175
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.8028
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.6505
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.4844
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.4763
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.272
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0055",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.7849
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.7791
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.5689
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.446
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.3531
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.2441
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.2152
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0056",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.892
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.7434
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.7133
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.6099
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.5215
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.4831
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.4758
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.338
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.2691
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.2006
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0057",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.8859
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.6186
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.6176
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.5104
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.4975
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.4898
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.4838
+        },
+        {
+          "enterprise_id": "ent-0000",
+          "score": 0.2609
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.2341
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0058",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.8832
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.8129
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.6556
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.5952
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.5293
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.5172
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.5005
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.4477
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.4107
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.3449
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.2266
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.2062
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0059",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.8198
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.6933
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.6211
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.511
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.4761
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.417
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.4154
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.357
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.334
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.2519
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0060",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.9319
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.8825
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.8445
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.6752
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.6383
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.5948
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.5335
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.5059
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.4408
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0061",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.928
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.9252
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.9197
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.8186
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.7766
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.6028
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.559
+        },
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.3524
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.3308
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.2158
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0062",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.9404
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.923
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.7408
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.6476
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.6108
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.4786
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.4353
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.4199
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.3307
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.2048
+        }
+      ],
+      "requirement_type": "demand"
+    },
+    {
+      "card_id": "card-0063",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.9341
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.9249
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.9141
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.8435
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.7662
+        },
+        {
+          "enterprise_id": "ent-0000",
+          "score": 0.7025
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.6047
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.5966
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.5738
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.569
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.5268
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.4948
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.4581
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0064",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0012",
+          "score": 0.8157
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.7333
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.6141
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.5207
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.4257
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.242
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0065",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.9019
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.7902
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.709
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.4227
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.4172
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.3513
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.3261
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.2135
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0066",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.8984
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.7908
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.5319
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.5251
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.4913
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.4909
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.4712
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.4439
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.3533
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.3199
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.3133
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.2525
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.2432
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0067",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.9469
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.9429
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.9199
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.7485
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.6908
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.5105
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.4491
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.4378
+        },
+        {
+          "enterprise_id": "ent-0012",
+          "score": 0.2822
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.2084
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0068",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.892
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.7213
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.5896
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.473
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.3669
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.3459
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.3004
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0069",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.61
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.5192
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.4923
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.4616
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.4535
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.3674
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.3629
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.3387
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.2444
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0070",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.9304
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.8706
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.8624
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.5629
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.4052
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.3447
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0071",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.7339
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.5777
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.5374
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.5339
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.5144
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.4442
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.4383
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0072",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.9242
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.8285
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.646
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.4438
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.3994
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.3558
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.3158
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.3056
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.2957
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.2871
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.2659
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.265
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.2528
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0073",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.8844
+        },
+        {
+          "enterprise_id": "ent-0058",
+          "score": 0.8547
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.7852
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.6146
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.5448
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.4484
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.4478
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.2913
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.2764
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.2268
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0074",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.849
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.777
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.7699
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.7549
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.749
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.6448
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.5934
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.5267
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.5074
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.4211
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.4058
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.2876
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.235
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0075",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.9081
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.9046
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.8436
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.8131
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.7725
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.6138
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.5357
+        },
+        {
+          "enterprise_id": "ent-0012",
+          "score": 0.534
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.3811
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0076",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.8698
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.8591
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.825
+        },
+        {
+          "enterprise_id": "ent-0053",
+          "score": 0.8069
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.6939
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.5961
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.5229
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0077",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0048",
+          "score": 0.9203
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.8797
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.7117
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.5731
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.4944
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.3795
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.3488
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.3252
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.2885
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0078",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.8821
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.8754
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.8074
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.8058
+        },
+        {
+          "enterprise_id": "ent-0011",
+          "score": 0.6416
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.5919
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.5726
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.5232
+        },
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.4578
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.3812
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.2987
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0079",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.9062
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.8651
+        },
+        {
+          "enterprise_id": "ent-0023",
+          "score": 0.7271
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.7227
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.6744
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.642
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.6169
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.5558
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.447
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.4099
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.2934
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0080",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.9282
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.9114
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.8274
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.731
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.6074
+        },
+        {
+          "enterprise_id": "ent-0057",
+          "score": 0.5308
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.4943
+        },
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.4846
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.465
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.2038
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0081",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.7512
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.6328
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.6161
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.5742
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.5714
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.4677
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.4311
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.3819
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.2887
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0082",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.8982
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.8739
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.7354
+        },
+        {
+          "enterprise_id": "ent-0049",
+          "score": 0.7245
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.6951
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.6609
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.5662
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.5465
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.5369
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.473
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.2451
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.2364
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0083",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0037",
+          "score": 0.9263
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.878
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.7085
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.6183
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.5144
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.5114
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.4914
+        },
+        {
+          "enterprise_id": "ent-0047",
+          "score": 0.4257
+        },
+        {
+          "enterprise_id": "ent-0005",
+          "score": 0.3184
+        },
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.3167
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.3135
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.2856
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.2724
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0084",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.8902
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.8812
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.8429
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.817
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.6305
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.6222
+        },
+        {
+          "enterprise_id": "ent-0008",
+          "score": 0.4722
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.407
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0085",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.6852
+        },
+        {
+          "enterprise_id": "ent-0056",
+          "score": 0.554
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.4226
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.329
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.299
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.2684
+        },
+        {
+          "enterprise_id": "ent-0043",
+          "score": 0.2621
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0086",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0035",
+          "score": 0.8425
+        },
+        {
+          "enterprise_id": "ent-0055",
+          "score": 0.841
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.6159
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.6001
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.5851
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.4081
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.3439
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0087",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.9398
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.7909
+        },
+        {
+          "enterprise_id": "ent-0022",
+          "score": 0.6272
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.4369
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.3667
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.3607
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.3358
+        },
+        {
+          "enterprise_id": "ent-0054",
+          "score": 0.3169
+        },
+        {
+          "enterprise_id": "ent-0030",
+          "score": 0.2531
+        },
+        {
+          "enterprise_id": "ent-0034",
+          "score": 0.2247
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0088",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0016",
+          "score": 0.763
+        },
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.6036
+        },
+        {
+          "enterprise_id": "ent-0017",
+          "score": 0.4872
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.3804
+        },
+        {
+          "enterprise_id": "ent-0059",
+          "score": 0.2731
+        },
+        {
+          "enterprise_id": "ent-0031",
+          "score": 0.2262
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.2226
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.2215
+        },
+        {
+          "enterprise_id": "ent-0050",
+          "score": 0.208
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0089",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.9154
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.9044
+        },
+        {
+          "enterprise_id": "ent-0052",
+          "score": 0.8212
+        },
+        {
+          "enterprise_id": "ent-0007",
+          "score": 0.6273
+        },
+        {
+          "enterprise_id": "ent-0018",
+          "score": 0.6046
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.4762
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.4608
+        },
+        {
+          "enterprise_id": "ent-0006",
+          "score": 0.2985
+        },
+        {
+          "enterprise_id": "ent-0029",
+          "score": 0.2675
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.2201
+        },
+        {
+          "enterprise_id": "ent-0045",
+          "score": 0.2176
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0090",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0032",
+          "score": 0.8613
+        },
+        {
+          "enterprise_id": "ent-0003",
+          "score": 0.8261
+        },
+        {
+          "enterprise_id": "ent-0026",
+          "score": 0.794
+        },
+        {
+          "enterprise_id": "ent-0044",
+          "score": 0.6749
+        },
+        {
+          "enterprise_id": "ent-0033",
+          "score": 0.4458
+        },
+        {
+          "enterprise_id": "ent-0012",
+          "score": 0.3978
+        },
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.3285
+        },
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.2599
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0091",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0013",
+          "score": 0.9445
+        },
+        {
+          "enterprise_id": "ent-0004",
+          "score": 0.7649
+        },
+        {
+          "enterprise_id": "ent-0021",
+          "score": 0.6936
+        },
+        {
+          "enterprise_id": "ent-0024",
+          "score": 0.5448
+        },
+        {
+          "enterprise_id": "ent-0014",
+          "score": 0.3764
+        },
+        {
+          "enterprise_id": "ent-0027",
+          "score": 0.35
+        },
+        {
+          "enterprise_id": "ent-0002",
+          "score": 0.2106
+        },
+        {
+          "enterprise_id": "ent-0010",
+          "score": 0.2089
+        },
+        {
+          "enterprise_id": "ent-0042",
+          "score": 0.2081
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0092",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.7325
+        },
+        {
+          "enterprise_id": "ent-0020",
+          "score": 0.5548
+        },
+        {
+          "enterprise_id": "ent-0001",
+          "score": 0.5453
+        },
+        {
+          "enterprise_id": "ent-0051",
+          "score": 0.417
+        },
+        {
+          "enterprise_id": "ent-0041",
+          "score": 0.3023
+        },
+        {
+          "enterprise_id": "ent-0039",
+          "score": 0.221
+        },
+        {
+          "enterprise_id": "ent-0009",
+          "score": 0.208
+        }
+      ],
+      "requirement_type": "partnership"
+    },
+    {
+      "card_id": "card-0093",
+      "ranked": [
+        {
+          "enterprise_id": "ent-0046",
+          "score": 0.9358
+        },
+        {
+          "enterprise_id": "ent-0019",
+          "score": 0.9118
+        },
+        {
+          "enterprise_id": "ent-0036",
+          "score": 0.8718
+        },
+        {
+          "enterprise_id": "ent-0015",
+          "score": 0.8247
+        },
+        {
+          "enterprise_id": "ent-0025",
+          "score": 0.7414
+        },
+        {
+          "enterprise_id": "ent-0038",
+          "score": 0.7346
+        },
+        {
+          "enterprise_id": "ent-0028",
+          "score": 0.5683
+        },
+        {
+          "enterprise_id": "ent-0040",
+          "score": 0.3561
+        }
+      ],
+      "requirement_type": "partnership"
+    }
+  ],
+  "display_threshold": 0.45,
+  "enterprises": [
+    {
+      "enterprise_id": "ent-0000",
+      "joined_on": "2026-10-15"
+    },
+    {
+      "enterprise_id": "ent-0001",
+      "joined_on": "2026-11-08"
+    },
+    {
+      "enterprise_id": "ent-0002",
+      "joined_on": "2026-03-20"
+    },
+    {
+      "enterprise_id": "ent-0003",
+      "joined_on": "2026-05-21"
+    },
+    {
+      "enterprise_id": "ent-0004",
+      "joined_on": "2026-05-17"
+    },
+    {
+      "enterprise_id": "ent-0005",
+      "joined_on": "2026-07-26"
+    },
+    {
+      "enterprise_id": "ent-0006",
+      "joined_on": "2026-03-24"
+    },
+    {
+      "enterprise_id": "ent-0007",
+      "joined_on": "2026-07-04"
+    },
+    {
+      "enterprise_id": "ent-0008",
+      "joined_on": "2026-04-15"
+    },
+    {
+      "enterprise_id": "ent-0009",
+      "joined_on": "2026-11-02"
+    },
+    {
+      "enterprise_id": "ent-0010",
+      "joined_on": "2026-01-01"
+    },
+    {
+      "enterprise_id": "ent-0011",
+      "joined_on": "2026-04-09"
+    },
+    {
+      "enterprise_id": "ent-0012",
+      "joined_on": "2026-09-12"
+    },
+    {
+      "enterprise_id": "ent-0013",
+      "joined_on": "2026-05-23"
+    },
+    {
+      "enterprise_id": "ent-0014",
+      "joined_on": "2026-09-06"
+    },
+    {
+      "enterprise_id": "ent-0015",
+      "joined_on": "2026-05-09"
+    },
+    {
+      "enterprise_id": "ent-0016",
+      "joined_on": "2026-03-18"
+    },
+    {
+      "enterprise_id": "ent-0017",
+      "joined_on": "2026-09-22"
+    },
+    {
+      "enterprise_id": "ent-0018",
+      "joined_on": "2026-06-06"
+    },
+    {
+      "enterprise_id": "ent-0019",
+      "joined_on": "2026-02-24"
+    },
+    {
+      "enterprise_id": "ent-0020",
+      "joined_on": "2026-05-10"
+    },
+    {
+      "enterprise_id": "ent-0021",
+      "joined_on": "2026-04-06"
+    },
+    {
+      "enterprise_id": "ent-0022",
+      "joined_on": "2026-03-22"
+    },
+    {
+      "enterprise_id": "ent-0023",
+      "joined_on": "2026-11-06"
+    },
+    {
+      "enterprise_id": "ent-0024",
+      "joined_on": "2026-02-11"
+    },
+    {
+      "enterprise_id": "ent-0025",
+      "joined_on": "2026-10-16"
+    },
+    {
+      "enterprise_id": "ent-0026",
+      "joined_on": "2026-02-12"
+    },
+    {
+      "enterprise_id": "ent-0027",
+      "joined_on": "2026-05-07"
+    },
+    {
+      "enterprise_id": "ent-0028",
+      "joined_on": "2026-06-23"
+    },
+    {
+      "enterprise_id": "ent-0029",
+      "joined_on": "2026-07-16"
+    },
+    {
+      "enterprise_id": "ent-0030",
+      "joined_on": "2026-01-03"
+    },
+    {
+      "enterprise_id": "ent-0031",
+      "joined_on": "2026-09-04"
+    },
+    {
+      "enterprise_id": "ent-0032",
+      "joined_on": "2026-07-14"
+    },
+    {
+      "enterprise_id": "ent-0033",
+      "joined_on": "2026-09-13"
+    },
+    {
+      "enterprise_id": "ent-0034",
+      "joined_on": "2026-09-14"
+    },
+    {
+      "enterprise_id": "ent-0035",
+      "joined_on": "2026-01-08"
+    },
+    {
+      "enterprise_id": "ent-0036",
+      "joined_on": "2026-03-27"
+    },
+    {
+      "enterprise_id": "ent-0037",
+      "joined_on": "2026-07-25"
+    },
+    {
+      "enterprise_id": "ent-0038",
+      "joined_on": "2026-02-22"
+    },
+    {
+      "enterprise_id": "ent-0039",
+      "joined_on": "2026-11-10"
+    },
+    {
+      "enterprise_id": "ent-0040",
+      "joined_on": "2026-09-03"
+    },
+    {
+      "enterprise_id": "ent-0041",
+      "joined_on": "2026-08-23"
+    },
+    {
+      "enterprise_id": "ent-0042",
+      "joined_on": "2026-05-16"
+    },
+    {
+      "enterprise_id": "ent-0043",
+      "joined_on": "2026-08-01"
+    },
+    {
+      "enterprise_id": "ent-0044",
+      "joined_on": "2026-05-18"
+    },
+    {
+      "enterprise_id": "ent-0045",
+      "joined_on": "2026-09-09"
+    },
+    {
+      "enterprise_id": "ent-0046",
+      "joined_on": "2026-10-14"
+    },
+    {
+      "enterprise_id": "ent-0047",
+      "joined_on": "2026-11-11"
+    },
+    {
+      "enterprise_id": "ent-0048",
+      "joined_on": "2026-02-26"
+    },
+    {
+      "enterprise_id": "ent-0049",
+      "joined_on": "2026-08-06"
+    },
+    {
+      "enterprise_id": "ent-0050",
+      "joined_on": "2026-09-27"
+    },
+    {
+      "enterprise_id": "ent-0051",
+      "joined_on": "2026-03-05"
+    },
+    {
+      "enterprise_id": "ent-0052",
+      "joined_on": "2026-05-02"
+    },
+    {
+      "enterprise_id": "ent-0053",
+      "joined_on": "2026-05-18"
+    },
+    {
+      "enterprise_id": "ent-0054",
+      "joined_on": "2026-01-12"
+    },
+    {
+      "enterprise_id": "ent-0055",
+      "joined_on": "2026-03-04"
+    },
+    {
+      "enterprise_id": "ent-0056",
+      "joined_on": "2026-09-09"
+    },
+    {
+      "enterprise_id": "ent-0057",
+      "joined_on": "2026-03-22"
+    },
+    {
+      "enterprise_id": "ent-0058",
+      "joined_on": "2026-11-13"
+    },
+    {
+      "enterprise_id": "ent-0059",
+      "joined_on": "2026-03-13"
+    }
+  ],
+  "generated_at": "2026-11-30T00:00:00+08:00",
+  "note": "fully fictional data; enterprise ids and dates are synthetic",
+  "policy_version": "replay-fictional-v1",
+  "snapshot_date": "2026-11-30"
+}

@@ -1,0 +1,115 @@
+{
+  "equivalent_survived": 1,
+  "killed": 17,
+  "results": [
+    {
+      "expected_failure_reason": "AC1 / policy: an unscorable card must not become a perfect zero",
+      "first_failure": "FAILED tests/test_ndcg_hand_computed.py::test_ndcg_undefined_when_every_label_has_zero_gain",
+      "name": "ndcg_zero_instead_of_null",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC1: the hand-computed DCG tables stop matching",
+      "first_failure": "FAILED tests/test_hand_sample_end_to_end.py::test_per_card_rows - assert 0.93...",
+      "name": "gain_linear_instead_of_exponential",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC1: rank 1 would be discounted, breaking every hand table",
+      "first_failure": "FAILED tests/test_hand_sample_end_to_end.py::test_per_card_rows - assert 0.96...",
+      "name": "discount_off_by_one",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC1: ideal ordering stops being ideal",
+      "first_failure": "FAILED tests/test_hand_sample_end_to_end.py::test_per_card_rows - assert 1.73...",
+      "name": "idcg_from_all_candidates_not_the_card",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "EQUIVALENT mutant, expected to survive: the double sum is already exactly 0 on a uniform vector",
+      "first_failure": "",
+      "name": "gini_definition_guard_removed",
+      "status": "equivalent_survived"
+    },
+    {
+      "expected_failure_reason": "AC2 companion: no exposure must not read as perfect equality",
+      "first_failure": "FAILED tests/test_gini_uniform_is_zero.py::test_gini_all_zero_is_none_not_zero",
+      "name": "gini_all_zero_returns_zero",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC2 companion: scale invariance and every hand vector break",
+      "first_failure": "FAILED tests/test_bootstrap_determinism.py::test_frame_and_direct_definition_agree_on_coverage_and_head",
+      "name": "gini_denominator_missing_mean",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC2 on the path the report uses: returns +/-2.2e-16 (a negative Gini) on uniform non-integer counts",
+      "first_failure": "FAILED tests/test_gini_uniform_is_zero.py::test_gini_sorted_is_exactly_zero_for_uniform_non_integer_counts",
+      "name": "gini_sorted_no_uniform_guard",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "cross-check: closed form and definition stop agreeing",
+      "first_failure": "FAILED tests/test_bootstrap_determinism.py::test_exposure_bootstrap_mean_is_reported_because_the_set_statistic_is_biased",
+      "name": "gini_sorted_wrong_weight",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC3: the 30-card control group stops reporting metrics",
+      "first_failure": "FAILED tests/test_sample_output_matches_acs.py::test_sample_output_is_regenerable_and_byte_stable",
+      "name": "subgroup_threshold_31",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC3: a 29-card group starts publishing numbers",
+      "first_failure": "FAILED tests/test_hand_sample_end_to_end.py::test_subgroups_below_threshold_report_only_the_count",
+      "name": "subgroup_small_block_keeps_metrics",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "AC1 + adoption: precision and MRR stop matching the hand tables",
+      "first_failure": "FAILED tests/test_hand_sample_end_to_end.py::test_row_counts_and_universe - a...",
+      "name": "relevant_at_1",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "short-list policy: a 3-candidate card would be scored out of 5",
+      "first_failure": "FAILED tests/test_hand_sample_end_to_end.py::test_per_card_rows - assert 0.4 ...",
+      "name": "precision_denominator_padded",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "the 90-day boundary is inclusive; the boundary test must fail",
+      "first_failure": "FAILED tests/test_exposure_metrics.py::test_new_member_window_is_inclusive_at_ninety_days",
+      "name": "new_member_excludes_90_days",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "head set definition: at n=10 the head must be exactly 1 enterprise",
+      "first_failure": "FAILED tests/test_exposure_metrics.py::test_head_grows_to_two_at_eleven_enterprises",
+      "name": "head_uses_floor_not_ceil",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "cluster unit: the pooled interval would change shape",
+      "first_failure": "FAILED tests/test_bootstrap_determinism.py::test_resampling_unit_is_the_card_not_the_row",
+      "name": "bootstrap_resamples_rows_not_cards",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "self-description: --seed would be echoed but never used",
+      "first_failure": "FAILED tests/test_bootstrap_determinism.py::test_different_seed_changes_the_interval_but_not_the_point_estimate",
+      "name": "seed_ignored_by_bootstrap",
+      "status": "killed"
+    },
+    {
+      "expected_failure_reason": "data_quality promise: a missing join date must be reported, not a KeyError",
+      "first_failure": "FAILED tests/test_validation_and_cli.py::test_enterprise_without_join_date_is_reported",
+      "name": "missing_join_date_crashes",
+      "status": "killed"
+    }
+  ],
+  "total": 18
+}
